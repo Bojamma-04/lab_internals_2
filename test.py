@@ -1,4 +1,2 @@
 print("vvce")
-print("mysore")
-print("VVCE")
-
+print("Vidyavardhaka")
