@@ -1,4 +1,4 @@
 print("vvce")
 print("mysore")
-PRINT("VVCE")
+print("VVCE")
 
